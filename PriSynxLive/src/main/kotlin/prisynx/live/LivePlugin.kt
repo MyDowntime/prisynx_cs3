@@ -12,6 +12,8 @@ class LivePlugin : Plugin() {
         registerMainAPI(SportzXProvider())
         registerMainAPI(VavooProvider())
         registerMainAPI(PartiteLiveProvider())
+        registerMainAPI(MatchoraProvider())
+        registerMainAPI(ZLiveProvider())
         openSettings = { ctx -> LiveSettingsDialog.show(ctx) }
     }
 }

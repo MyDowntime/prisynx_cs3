@@ -86,4 +86,44 @@ object LiveSettings {
         val cur = strSet("pa_channels") ?: all.filter { channelSelected(it.slug, it.country) }.map { it.slug }.toSet()
         putSet("pa_channels", if (on) cur + slug else cur - slug)
     }
+
+    // ── HTSport · Matchora ──
+    var mxHtChannels: Boolean
+        get() = bool("mx_ht_channels", true)
+        set(v) = setBool("mx_ht_channels", v)
+    var mxHtMatches: Boolean
+        get() = bool("mx_ht_matches", true)
+        set(v) = setBool("mx_ht_matches", v)
+    var mxLive: Boolean
+        get() = bool("mx_live", true)
+        set(v) = setBool("mx_live", v)
+    var mxSchedule: Boolean
+        get() = bool("mx_schedule", true)
+        set(v) = setBool("mx_schedule", v)
+    var mxItChannels: Boolean
+        get() = bool("mx_it_channels", true)
+        set(v) = setBool("mx_it_channels", v)
+
+    // ── ZLive ──
+    var zliveItalia: Boolean
+        get() = bool("zlive_italia", true)
+        set(v) = setBool("zlive_italia", v)
+
+    fun isZliveCatEnabled(cat: String) = !bool("zlive_off_${cat.lowercase()}", false)
+    fun setZliveCatEnabled(cat: String, on: Boolean) = setBool("zlive_off_${cat.lowercase()}", !on)
+
+    private val BASE_ZLIVE_CATS = listOf("Sports", "Kids", "F1", "Entertainment", "Other")
+
+    fun allZliveCats(): List<String> {
+        val seen = prefs?.getStringSet("seen_zlive_cats", emptySet()).orEmpty()
+        return (BASE_ZLIVE_CATS + seen).distinctBy { it.lowercase() }
+            .sortedWith(compareBy<String>({ it.equals("Other", true) }, { it.lowercase() }))
+    }
+
+    fun rememberZliveCats(cats: Collection<String>) {
+        val p = prefs ?: return
+        val old = p.getStringSet("seen_zlive_cats", emptySet()).orEmpty()
+        val merged = old + cats.filter { c -> BASE_ZLIVE_CATS.none { it.equals(c, true) } }
+        if (merged.size != old.size) p.edit().putStringSet("seen_zlive_cats", HashSet(merged)).apply()
+    }
 }
