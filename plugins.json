@@ -1,0 +1,537 @@
+[
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Altadefinizione.png",
+        "fileHash": "sha256-a83784cd7c28daab9ecdfe43a97a594b69f7c62563b56d1438eba29b8717a3a5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 212712,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "Altadefinizione",
+        "description": "Altadefinizione: film e serie TV in streaming.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/Altadefinizione.cs3",
+        "name": "Altadefinizione"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/AnimeSaturn.png",
+        "fileHash": "sha256-ab0c327dc22b7215b5d21588ee06b05c9074ad37f5af4c148b06772b32c87bb1",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 229065,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 4,
+        "internalName": "AnimeSaturn",
+        "description": "AnimeSaturn: anime sub ITA e ITA con mapping TMDB, sezioni della home e filtri locali.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/AnimeSaturn.cs3",
+        "name": "AnimeSaturn"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/AnimeUnity.png",
+        "fileHash": "sha256-264030888d2c6ef8c043c22ff8429edc82e8d873111f52702656f2f6b088c36e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 240176,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 6,
+        "internalName": "AnimeUnity",
+        "description": "AnimeUnity: anime sub ITA e ITA con mapping TMDB, sezioni della home e filtri locali.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/AnimeUnity.cs3",
+        "name": "AnimeUnity"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/AnimeWorld.png",
+        "fileHash": "sha256-2212dad4a326c04d275bb9f9603999ce7501cced7c722893266990572254ef22",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 231820,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 4,
+        "internalName": "AnimeWorld",
+        "description": "AnimeWorld: anime sub ITA e ITA con mapping TMDB, sezioni della home e filtri locali.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/AnimeWorld.cs3",
+        "name": "AnimeWorld"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/CB01.png",
+        "fileHash": "sha256-d5ba81de7e8365927e0a1d67a6065274692ef0a38e6ffd413ba84886705f1f76",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 220682,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 7,
+        "internalName": "CB01",
+        "description": "CB01: film e serie TV in streaming.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/CB01.cs3",
+        "name": "CB01"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/DualSync.png",
+        "fileHash": "sha256-4d5456f188d8b6fd396b34ae3bb56102e675b45ed39012c1d449b018b8be7395",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 227498,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 5,
+        "internalName": "DualSync",
+        "description": "DualSync: video 4K/FHD con audio ITA sincronizzato.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/DualSync.cs3",
+        "name": "DualSync"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Eurostreaming.png",
+        "fileHash": "sha256-082cb94cd14de5a0f5590cf56644d76de036f92d0ee47f82f87c132c695325f3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 214779,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 7,
+        "internalName": "Eurostreaming",
+        "description": "Eurostreaming: film e serie TV in streaming.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/Eurostreaming.cs3",
+        "name": "Eurostreaming"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Filmez.png",
+        "fileHash": "sha256-964371e73a0010142059179f2089948401dd5560548dcd014ee6d88e33da13ff",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 208660,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 6,
+        "internalName": "Filmez",
+        "description": "Filmez: catalogo film WordPress via MaxStream.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/Filmez.cs3",
+        "name": "Filmez"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Guardoserie.png",
+        "fileHash": "sha256-3e60934845a632da9f615555baebc87225eaed82e09ddd621355d21d29290226",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 233552,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 3,
+        "internalName": "Guardoserie",
+        "description": "Guardoserie: film e serie TV dal catalogo Guardoserie.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/Guardoserie.cs3",
+        "name": "Guardoserie"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/IlCorsaroViola.png",
+        "fileHash": "sha256-a85da3c9d7f702191360fa9bf34e002d1e38658771e69e062b1a81185fed7620",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 216449,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 8,
+        "internalName": "IlCorsaroViola",
+        "description": "IlCorsaroViola: torrent P2P con seeders e formati 4K/1080p; con Real-Debrid, AllDebrid o TorBox i magnet diventano link diretti (con attesa configurabile del download).",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/IlCorsaroViola.cs3",
+        "name": "IlCorsaroViola"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/KissKH.png",
+        "fileHash": "sha256-269e4abf57b34188968e559a0da8526dd136a78712a4dfe4fd9de0b394c8a8e5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 262299,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "AsianDrama",
+            "TvSeries",
+            "Movie",
+            "Anime",
+            "AnimeMovie"
+        ],
+        "version": 6,
+        "internalName": "KissKH",
+        "description": "Catalogo KissKH nativo, drama e film asiatici con sottotitoli ITA/ENG e traduzione DeepL opzionale.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/KissKH.cs3",
+        "name": "KissKH"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Mediaset.png",
+        "fileHash": "sha256-f8a88ef6c74a12d1a5a9bbe57b87423753e48583d6608c4f99776df2c187b80f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 338614,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Live"
+        ],
+        "version": 11,
+        "internalName": "Mediaset",
+        "description": "Mediaset Infinity e WittyTV: dirette TV (clear DASH + Widevine), programmi, fiction, film e clip fino a 1080p con sottotitoli, QR login opzionale per SVOD e fallback EasyProxy.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/Mediaset.cs3",
+        "name": "Mediaset"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/MovyITA.png",
+        "fileHash": "sha256-4f29db59149b1bd38d40cb6ca521282888f4161767d175bcc1737b39f7ba7317",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 230329,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 7,
+        "internalName": "MovyITA",
+        "description": "MovyITA: film e serie TV con sorgenti VixSrc.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/MovyITA.cs3",
+        "name": "MovyITA"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/OnlineSerieTV.png",
+        "fileHash": "sha256-8186bc03b38a0805dd1b1c36df2a0f8cbbaecd47cd8054db35bb6aede21639f3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 208742,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 6,
+        "internalName": "OnlineSerieTV",
+        "description": "OnlineSerieTV: film e serie TV WordPress via MaxStream.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/OnlineSerieTV.cs3",
+        "name": "OnlineSerieTV"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PaCC.png",
+        "fileHash": "sha256-49c4547a3f032621e093998781a9e337e12c9e7dc0b7f8013a17286a82f09e3b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 213622,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Live",
+            "TvSeries"
+        ],
+        "version": 3,
+        "internalName": "PaCC",
+        "description": "PaCC (partite.cc): eventi sportivi in diretta e replay.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/PaCC.cs3",
+        "name": "PaCC"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PriSynx.png",
+        "fileHash": "sha256-4ab5b8b040a02ca862a9945c7b01bf4752020774ab57317a3852a891d9a0a475",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 234127,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Others"
+        ],
+        "version": 3,
+        "internalName": "PriSync",
+        "description": "PriSync: salva e ripristina con un PIN tutta la configurazione di CloudStream (repository, plugin, impostazioni dei plugin, cronologia, preferiti). I plugin mancanti vengono riscaricati in automatico al riavvio.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/PriSync.cs3",
+        "name": "PriSync"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PriSynx.png",
+        "fileHash": "sha256-c7ca653008d2d9a35fea3543b6e0e0a2cef4257de70876f4a04abb456e42bcad",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 796008,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AsianDrama",
+            "Live"
+        ],
+        "version": 55,
+        "internalName": "PriSynx",
+        "description": "PriSynx: tutte le sorgenti in un'unica estensione (RaiPlay, Mediaset, Real Time e KissKH inclusi), con menu TV per scegliere provider, ordine, cataloghi TMDB, TopX, anime, RaiPlay, Real Time, Mediaset & WittyTV, KissKH, servizi debrid (con attesa del download) per IlCorsaroViola.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/PriSynx.cs3",
+        "name": "PriSynx"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/VavooLive.png",
+        "fileHash": "sha256-7043a653be40a357275fd0ed0842333924c6b4c552d8ae7458ecc353de64a7eb",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 232042,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 17,
+        "internalName": "PriSynxLive",
+        "description": "PriSynx Live: TV in diretta Vavoo, HTSport, SportzX, Partite.cc, StreamFree e FCTV33.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/PriSynxLive.cs3",
+        "name": "PriSynxLive"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/RaiPlay.png",
+        "fileHash": "sha256-8ad89a2c6eeda029538f7bd20152becd8298c1b59ad6dcea38a59d7f400f0a2e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 26442,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Live"
+        ],
+        "version": 4,
+        "internalName": "RaiPlay",
+        "description": "RaiPlay: film, serie TV, documentari e dirette Rai (catalogo ufficiale, senza DRM). Disponibile solo da Italia/Europa.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/RaiPlay.cs3",
+        "name": "RaiPlay"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/RealTime.png",
+        "fileHash": "sha256-ad491b61af24f06665e8ff7cd812565aef01d09c0cbd0c1ef310e303a7115499",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 230072,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Live",
+            "Movie"
+        ],
+        "version": 3,
+        "internalName": "RealTime",
+        "description": "Real Time: programmi e serie TV del canale Real Time.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/RealTime.cs3",
+        "name": "RealTime"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/Toonitalia.png",
+        "fileHash": "sha256-f20b9d48996c7135eaa5cfed35cf94363b91974012541130cd0cf535b3291ae9",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 227271,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie",
+            "OVA",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "Toonitalia",
+        "description": "Toonitalia: cartoni animati e anime in italiano.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/Toonitalia.cs3",
+        "name": "Toonitalia"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/VavooLive.png",
+        "fileHash": "sha256-974f51c8192485fc988ef7f13373eb39f28f27890e1fc87e622e0330c9c12e85",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 50601,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 10,
+        "internalName": "VavooLive",
+        "description": "Vavoo Live: canali TV in diretta (Italia di default, altre nazioni selezionabili da PriSynx) con copertine TvVoo.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/VavooLive.cs3",
+        "name": "VavooLive"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/VidFast.png",
+        "fileHash": "sha256-33830ff0b850d47b419e273491cf5352773fddaf728046d01b6df0929ea7eb70",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 242185,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 5,
+        "internalName": "VidFast",
+        "description": "VidFast: estrazione diretta vidfast.vc (server goldenkite) con audio ITA VixSrc + AutoSync.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/VidFast.cs3",
+        "name": "VidFast"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/VidxGo.png",
+        "fileHash": "sha256-2ea654607208cdcce41beb98763afb615a1169acb96eb704c236b50855a0a613",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 217980,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "VidxGo",
+        "description": "VidxGo: film e serie TV (IMDb) con flussi HLS fino a 4K.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/VidxGo.cs3",
+        "name": "VidxGo"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/VixSrc.png",
+        "fileHash": "sha256-30bc0aa97c4d4bbead23af15631a20b2c7bdd1ce49b8a7caad7bd5693ce7a574",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/qwertyuiop8899/prisynx_cs3",
+        "fileSize": 214647,
+        "status": 1,
+        "language": "it",
+        "authors": [
+            "PriSynx"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "VixSrc",
+        "description": "VixSrc: film e serie TV con streaming multi-qualita.",
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/builds/VixSrc.cs3",
+        "name": "VixSrc"
+    }
+]
