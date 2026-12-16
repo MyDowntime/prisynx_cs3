@@ -4,6 +4,6 @@
   "iconUrl": "https://raw.githubusercontent.com/MyDowntime/prisynx_cs3/main/assets/logos/IlCorsaroViola.png",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/MyDowntime/prisynx_cs3/builds/plugins-singoli.json"
+    "https://raw.githubusercontent.com/MyDowntime/prisynx_cs3/builds-test/plugins-singoli.json"
   ]
 }
