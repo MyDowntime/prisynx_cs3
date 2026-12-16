@@ -342,10 +342,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/qwertyuiop8899/prisynx_cs3/main/assets/logos/PriSynx.png",
-    "fileHash": "sha256-4aa7657781b659029375c154e61c45a8ef9cdcd81dc136edf4118353d0a521bd",
+    "fileHash": "sha256-ad99b656b301356aaf87819c03e8e17da9c00ba599a3aedce81bb886566d631e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/MyDowntime/prisynx_cs3",
-    "fileSize": 796697,
+    "fileSize": 797465,
     "status": 1,
     "language": "it",
     "authors": [
@@ -408,10 +408,10 @@
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/MyDowntime/prisynx_cs3/asia/assets/logos/DiscoveryChannel.png",
-    "fileHash": "sha256-25b009c9c583cb43c9a165658f489a289f84076d03091d1a5ee4e602c8e269a2",
+    "fileHash": "sha256-9cbc95770e04e7a2d733b8f11acba851fc95cd26fad36ad37161cfc2c8b8645e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/MyDowntime/prisynx_cs3",
-    "fileSize": 230242,
+    "fileSize": 231231,
     "status": 1,
     "language": "it",
     "authors": [
